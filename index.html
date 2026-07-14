@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brickley Automations — See What We Can Build For Your Business</title>
+  <meta name="description" content="Real before-and-after examples of how Brickley Automations transforms local wellness websites — testimonials, design, lead capture, online booking, and mobile." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       BRAND / DESIGN SYSTEM
+       ============================================================ */
+    :root {
+      --navy: #0b1f3a;
+      --navy-deep: #071528;
+      --navy-soft: #13315c;
+      --accent: #2f80ed;
+      --accent-dark: #1c63c9;
+      --ink: #1a2233;
+      --muted: #5b6779;
+      --line: #e6eaf0;
+      --bg: #f4f6fb;
+      --white: #ffffff;
+      --gold: #f5b301;
+      --shadow: 0 10px 30px rgba(11, 31, 58, 0.10);
+      --shadow-lg: 0 24px 60px rgba(11, 31, 58, 0.16);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    .wrap {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 1.02rem;
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+      box-shadow: 0 8px 20px rgba(47, 128, 237, 0.35);
+    }
+    .btn:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(47, 128, 237, 0.45);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--white);
+      box-shadow: none;
+      border: 1.5px solid rgba(255,255,255,0.4);
+    }
+    .btn-ghost:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.7);
+    }
+
+    /* ============================================================
+       HEADER
+       ============================================================ */
+    header.site-header {
+      background: var(--navy);
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 14px rgba(7, 21, 40, 0.25);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.18rem;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      color: var(--white);
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent) 0%, #6db3ff 100%);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--white);
+    }
+    .header-cta {
+      font-size: 0.95rem;
+      padding: 11px 22px;
+    }
+
+    /* ============================================================
+       HERO
+       ============================================================ */
+    .hero {
+      background:
+        radial-gradient(1200px 500px at 80% -10%, rgba(47,128,237,0.35), transparent 60%),
+        linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 96px 24px 108px;
+    }
+    .hero .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #9dc2ff;
+      background: rgba(47,128,237,0.15);
+      border: 1px solid rgba(47,128,237,0.3);
+      padding: 7px 16px;
+      border-radius: 999px;
+      margin-bottom: 26px;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      line-height: 1.1;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0 auto 20px;
+      max-width: 820px;
+    }
+    .hero p.sub {
+      font-size: clamp(1.05rem, 2.2vw, 1.3rem);
+      color: #c4d2e8;
+      max-width: 620px;
+      margin: 0 auto 38px;
+    }
+
+    /* ============================================================
+       SECTIONS (comparison blocks)
+       ============================================================ */
+    .section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .section:nth-child(even) { background: var(--white); }
+
+    .section-head {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 44px;
+    }
+    .section-num {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0 0 12px;
+      color: var(--navy);
+    }
+    .section-head p {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .panel {
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      background: var(--white);
+    }
+    .panel-label {
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 12px 20px;
+      letter-spacing: 0.01em;
+    }
+    .panel.before .panel-label {
+      background: #fdecec;
+      color: #c0392b;
+      border-bottom: 1px solid #f6d3d3;
+    }
+    .panel.after .panel-label {
+      background: #e7f7ee;
+      color: #1e8f52;
+      border-bottom: 1px solid #cdefd9;
+    }
+    .panel-body {
+      flex: 1;
+      padding: 26px;
+      background: var(--white);
+    }
+    .panel.before .panel-body {
+      /* the ugly examples set their own vibe inside */
+      background: #fbfbf7;
+    }
+
+    /* ============================================================
+       "BAD" EXAMPLE STYLES  (scoped, deliberately awful)
+       ============================================================ */
+    .bad {
+      font-family: 'Times New Roman', Times, serif;
+      color: #222;
+    }
+
+    /* 1. Bad testimonial */
+    .bad-testimonial {
+      font-size: 15px;
+    }
+    .bad-testimonial p {
+      margin: 0 0 10px;
+    }
+
+    /* 2. Bad website homepage */
+    .bad-home {
+      background: #eae2c9;
+      border: 4px ridge #999;
+      padding: 12px;
+      text-align: center;
+    }
+    .bad-home .logo {
+      font-family: 'Comic Sans MS', 'Comic Sans', cursive;
+      color: #d63384;
+      font-size: 28px;
+      font-weight: bold;
+      text-shadow: 2px 2px #ffd000;
+    }
+    .bad-home marquee, .bad-home .fake-marquee {
+      color: #cc0000;
+      font-weight: bold;
+      font-size: 13px;
+      display: block;
+      margin: 6px 0;
+    }
+    .bad-home h1 {
+      font-size: 19px;
+      color: #0000cc;
+      text-decoration: underline;
+      margin: 8px 0;
+      font-family: 'Comic Sans MS', cursive;
+    }
+    .bad-home p {
+      font-size: 13px;
+      margin: 6px 0;
+      color: #333;
+    }
+    .bad-home .links a {
+      color: #0000ee;
+      text-decoration: underline;
+      font-size: 13px;
+    }
+    .bad-home .hitcounter {
+      background: #000;
+      color: #0f0;
+      font-family: monospace;
+      display: inline-block;
+      padding: 2px 6px;
+      margin-top: 8px;
+      font-size: 12px;
+    }
+
+    /* 3. Bad contact */
+    .bad-contact {
+      font-size: 15px;
+    }
+
+    /* 4. Bad booking */
+    .bad-booking {
+      font-size: 15px;
+    }
+
+    /* 5. Bad mobile — cramped, overflowing */
+    .bad-mobile {
+      width: 520px;
+      max-width: 520px;
+      background: #f0e68c;
+      padding: 6px;
+      font-family: Arial, sans-serif;
+    }
+    .bad-mobile-scroll {
+      overflow-x: auto;
+    }
+    .bad-mobile h3 {
+      font-size: 24px;
+      color: #8b008b;
+      white-space: nowrap;
+      margin: 4px 0;
+    }
+    .bad-mobile p {
+      font-size: 11px;
+      margin: 4px 0;
+      color: #222;
+      white-space: nowrap;
+    }
+    .bad-mobile .tiny-btn {
+      font-size: 9px;
+      padding: 2px 4px;
+      background: #c0c0c0;
+      border: 2px outset #eee;
+      margin-right: 4px;
+    }
+    .bad-mobile .row {
+      display: flex;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    /* ============================================================
+       "GOOD" EXAMPLE STYLES  (scoped, polished)
+       ============================================================ */
+
+    /* 1. Good testimonials */
+    .good-testimonials {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .t-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 4px 14px rgba(11,31,58,0.05);
+    }
+    .t-stars { color: var(--gold); font-size: 15px; letter-spacing: 2px; margin-bottom: 8px; }
+    .t-quote { font-size: 0.92rem; color: var(--ink); margin: 0 0 14px; }
+    .t-person { display: flex; align-items: center; gap: 10px; }
+    .t-avatar {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy-soft), var(--accent));
+      color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+    .t-name { font-weight: 700; font-size: 0.88rem; line-height: 1.2; }
+    .t-role { font-size: 0.78rem; color: var(--muted); }
+
+    /* 2. Good homepage */
+    .good-home {
+      background: linear-gradient(180deg, #ffffff, #f7f9fd);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 34px 28px;
+      text-align: center;
+    }
+    .good-home .gh-brand {
+      font-weight: 800; color: var(--navy); letter-spacing: -0.01em;
+      font-size: 1rem; margin-bottom: 22px;
+    }
+    .good-home .gh-brand span { color: var(--accent); }
+    .good-home h3 {
+      font-size: 1.5rem; font-weight: 800; color: var(--navy);
+      letter-spacing: -0.02em; margin: 0 0 12px; line-height: 1.2;
+    }
+    .good-home p {
+      color: var(--muted); font-size: 0.98rem; margin: 0 auto 22px; max-width: 340px;
+    }
+    .good-home .mini-btn {
+      display: inline-block; background: var(--accent); color: #fff;
+      font-weight: 700; font-size: 0.9rem; padding: 12px 26px; border-radius: 999px;
+      text-decoration: none;
+    }
+
+    /* 3 & 4. Good forms */
+    .good-form { display: grid; gap: 14px; }
+    .good-form h3 {
+      margin: 0 0 4px; font-size: 1.15rem; color: var(--navy); font-weight: 800;
+    }
+    .field { display: grid; gap: 6px; }
+    .field label {
+      font-size: 0.82rem; font-weight: 600; color: var(--ink);
+    }
+    .field input, .field select, .field textarea {
+      font-family: inherit; font-size: 0.95rem;
+      padding: 11px 13px; border: 1px solid var(--line); border-radius: 10px;
+      background: #fbfcfe; color: var(--ink); width: 100%;
+      transition: border-color .15s ease, box-shadow .15s ease;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none; border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(47,128,237,0.15);
+    }
+    .field textarea { resize: vertical; min-height: 84px; }
+    .form-btn {
+      background: var(--accent); color: #fff; font-weight: 700; font-size: 0.98rem;
+      border: none; padding: 13px; border-radius: 10px; cursor: pointer;
+      transition: background .15s ease;
+    }
+    .form-btn:hover { background: var(--accent-dark); }
+    .form-note {
+      font-size: 0.82rem; color: var(--muted); text-align: center; margin: 2px 0 0;
+    }
+    .form-note strong { color: #1e8f52; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+    /* 5. Good mobile */
+    .good-mobile-frame {
+      max-width: 260px;
+      margin: 0 auto;
+      background: var(--navy);
+      border-radius: 28px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+    .good-mobile-screen {
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .gm-top {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 16px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+    .gm-body { padding: 18px 16px 22px; text-align: center; }
+    .gm-body h4 {
+      font-size: 1.15rem; color: var(--navy); margin: 0 0 8px; font-weight: 800; line-height: 1.25;
+    }
+    .gm-body p { font-size: 0.9rem; color: var(--muted); margin: 0 0 16px; }
+    .gm-btn {
+      display: block; background: var(--accent); color: #fff; font-weight: 700;
+      font-size: 1rem; padding: 14px; border-radius: 12px; text-decoration: none;
+      margin-bottom: 10px;
+    }
+    .gm-btn.alt { background: #eef3fb; color: var(--navy); }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    footer.site-footer {
+      background: linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 80px 24px 60px;
+    }
+    footer.site-footer h2 {
+      font-size: clamp(1.7rem, 3.6vw, 2.4rem);
+      font-weight: 800; letter-spacing: -0.02em; margin: 0 0 28px;
+    }
+    footer.site-footer .foot-note {
+      color: #a7bad6; font-size: 0.92rem; max-width: 560px; margin: 34px auto 0;
+    }
+    .foot-brand {
+      margin-top: 44px; padding-top: 26px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      color: #7f92b0; font-size: 0.85rem;
+    }
+    .foot-brand strong { color: #cdd9ec; }
+
+    /* ============================================================
+       CASE STUDY / FULL TRANSFORMATION
+       ============================================================ */
+    .case-study {
+      background: linear-gradient(180deg, #eef2f9 0%, #f4f6fb 100%);
+      padding: 84px 0 90px;
+      border-top: 1px solid var(--line);
+    }
+    .cs-filter-bar {
+      position: sticky;
+      top: 71px; /* below sticky header */
+      z-index: 50;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px;
+      margin: 0 auto 48px;
+      max-width: 760px;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      box-shadow: var(--shadow);
+    }
+    .filter-btn {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: transparent;
+      border: 1.5px solid transparent;
+      padding: 9px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background .15s ease, color .15s ease, border-color .15s ease;
+    }
+    .filter-btn:hover { background: #e7eef9; }
+    .filter-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .cs-row {
+      position: relative;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 30px;
+      margin-bottom: 34px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 150px;
+      transition: box-shadow .3s ease, transform .3s ease;
+    }
+    .cs-tag {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: #eaf2fe;
+      border: 1px solid #cfe1fb;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .cs-row h3.cs-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+      margin: 0 0 22px;
+      padding-right: 120px;
+    }
+    .cs-value {
+      margin: 22px 0 0;
+      padding: 16px 20px;
+      background: #f4f8fd;
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+    .cs-value strong { color: var(--navy); }
+
+    /* highlight pulse when a filter targets a row */
+    @keyframes csPulse {
+      0%   { box-shadow: 0 0 0 0 rgba(47,128,237,0.55), var(--shadow); }
+      70%  { box-shadow: 0 0 0 16px rgba(47,128,237,0), var(--shadow); }
+      100% { box-shadow: 0 0 0 0 rgba(47,128,237,0), var(--shadow); }
+    }
+    .cs-highlight {
+      animation: csPulse 1.4s ease-out 1;
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* browser chrome for the "real site" mocks */
+    .browser-frame {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(11,31,58,0.08);
+      background: #fff;
+    }
+    .browser-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      background: #f1f4f9;
+      border-bottom: 1px solid var(--line);
+    }
+    .browser-dots { display: flex; gap: 6px; }
+    .browser-dots span {
+      width: 11px; height: 11px; border-radius: 50%; display: block;
+    }
+    .browser-dots span:nth-child(1) { background: #ff5f57; }
+    .browser-dots span:nth-child(2) { background: #febc2e; }
+    .browser-dots span:nth-child(3) { background: #28c840; }
+    .browser-url {
+      flex: 1;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      font-size: 0.74rem;
+      color: var(--muted);
+      padding: 4px 10px;
+      text-align: center;
+    }
+    /* ugly chrome variant for the "before" */
+    .browser-frame.old .browser-bar { background: #d9d4c2; }
+    .browser-frame.old .browser-url { color: #7a6f4a; font-family: 'Times New Roman', serif; }
+    .browser-body { padding: 22px; }
+    .browser-body.plain { background: #fbfbf7; }
+
+    /* ============================================================
+       TABS (examples section) + FILTER SHOW/HIDE
+       ============================================================ */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      max-width: 780px;
+      margin: 0 auto 40px;
+    }
+    .tab-btn {
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--white);
+      border: 1.5px solid var(--line);
+      padding: 11px 20px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease;
+    }
+    .tab-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .tab-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+      box-shadow: 0 6px 16px rgba(11,31,58,0.18);
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; animation: fadeIn .3s ease; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    /* case study rows filtered out */
+    .cs-row.cs-hidden { display: none; }
+
+    /* ============================================================
+       RESPONSIVE
+       ============================================================ */
+    @media (max-width: 760px) {
+      .compare { grid-template-columns: 1fr; }
+      .good-testimonials { grid-template-columns: 1fr; }
+      .field-row { grid-template-columns: 1fr; }
+      .header-cta { display: none; }
+      .header-inner { padding: 14px 20px; }
+      .hero { padding: 72px 20px 80px; }
+      .section { padding: 56px 0; }
+      .cs-row { padding: 22px 18px; }
+      .cs-tag { position: static; display: inline-block; margin-bottom: 12px; }
+      .cs-row h3.cs-title { padding-right: 0; }
+      .cs-filter-bar { top: 63px; border-radius: 18px; }
+      .case-study { padding: 60px 0 70px; }
+
+      /* make tab + filter bars horizontal swipe strips on phones */
+      .tabs {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 8px;
+        margin-bottom: 28px;
+        scrollbar-width: none;
+      }
+      .tabs::-webkit-scrollbar { display: none; }
+      .tab-btn { flex: 0 0 auto; }
+      .cs-filter-bar {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .cs-filter-bar::-webkit-scrollbar { display: none; }
+      .filter-btn { flex: 0 0 auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://brickleyautomations.com">
+        <span class="brand-mark">BA</span>
+        Brickley Automations
+      </a>
+      <a class="btn header-cta" href="https://brickleyautomations.com">Work With Us</a>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">For Local Wellness Businesses</span>
+      <h1>See exactly what we can build for your business</h1>
+      <p class="sub">Real examples of how we transform local wellness websites.</p>
+      <a class="btn" href="https://brickleyautomations.com">Get This For Your Business</a>
+    </div>
+  </section>
+
+  <!-- ===================== WHAT WE CAN BUILD (tabbed) ===================== -->
+  <section class="section" id="examples">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num">What We Can Build</span>
+        <h2>Five upgrades, side by side</h2>
+        <p>Tap a category to see the before &amp; after — no endless scrolling.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Example categories">
+        <button class="tab-btn active" data-tab="ex-testimonials">Testimonials</button>
+        <button class="tab-btn" data-tab="ex-design">Website Design</button>
+        <button class="tab-btn" data-tab="ex-contact">Contact Form</button>
+        <button class="tab-btn" data-tab="ex-booking">Booking</button>
+        <button class="tab-btn" data-tab="ex-mobile">Mobile</button>
+      </div>
+
+      <div class="tab-panel active" id="ex-testimonials">
+        <div class="section-head">
+          <span class="section-num">01 — Testimonials</span>
+        <h2>Turn happy clients into trust</h2>
+        <p>A wall of plain text gets ignored. Structured social proof builds instant credibility.</p>
+      </div>
+
+      <div class="compare">
+        <!-- BEFORE -->
+        <div class="panel before">
+          <div class="panel-label">❌ Before</div>
+          <div class="panel-body">
+            <div class="bad bad-testimonial">
+              <p>Great service! - John</p>
+              <p>they were really good i liked it a lot would recommend to anyone thanks so much - sarah m</p>
+              <p>Good.</p>
+              <p>very professional and nice people 5 stars!!! call them - Mike T. also the parking was easy</p>
+              <p>i felt better after - anonymous</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AFTER -->
+        <div class="panel after">
+          <div class="panel-label">✅ After</div>
+          <div class="panel-body">
+            <div class="good-testimonials">
+              <div class="t-card">
+                <div class="t-stars">★★★★★</div>
+                <p class="t-quote">"Six weeks of back pain gone. The team actually listened and built a plan around my schedule."</p>
+                <div class="t-person">
+                  <div class="t-avatar">JD</div>
+                  <div>
+                    <div class="t-name">John Delaney</div>
+                    <div class="t-role">Physical Therapy Patient</div>
+                  </div>
+                </div>
+              </div>
+              <div class="t-card">
+                <div class="t-stars">★★★★★</div>
+                <p class="t-quote">"Booking was easy and I was seen on time. Genuinely the best care I've had in years."</p>
+                <div class="t-person">
+                  <div class="t-avatar">SM</div>
+                  <div>
+                    <div class="t-name">Sarah Martinez</div>
+                    <div class="t-role">Massage Therapy Client</div>
+                  </div>
+                </div>
+              </div>
+              <div class="t-card">
+                <div class="t-stars">★★★★★</div>
+                <p class="t-quote">"Professional from the first visit. My mobility has improved more than I expected."</p>
+                <div class="t-person">
+                  <div class="t-avatar">MT</div>
+                  <div>
+                    <div class="t-name">Mike Thompson</div>
+                    <div class="t-role">Chiropractic Patient</div>
+                  </div>
+                </div>
+              </div>
+              <div class="t-card">
+                <div class="t-stars">★★★★★</div>
+                <p class="t-quote">"Warm, knowledgeable, and thorough. I've already referred two friends."</p>
+                <div class="t-person">
+                  <div class="t-avatar">EP</div>
+                  <div>
+                    <div class="t-name">Emily Parker</div>
+                    <div class="t-role">Wellness Client</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="tab-panel" id="ex-design">
+        <div class="section-head">
+          <span class="section-num">02 — Website Design</span>
+        <h2>A homepage that earns the click</h2>
+        <p>Cluttered, dated pages push people away. Clean hierarchy points them to one clear action.</p>
+      </div>
+
+      <div class="compare">
+        <!-- BEFORE -->
+        <div class="panel before">
+          <div class="panel-label">❌ Before</div>
+          <div class="panel-body">
+            <div class="bad-home">
+              <div class="logo">~*~ Wellness Zone ~*~</div>
+              <div class="fake-marquee">*** WELCOME TO OUR WEBSITE!!! WE ARE THE BEST IN TOWN CALL NOW ***</div>
+              <h1>Welcome To Our Health And Wellness Center Website Homepage!!</h1>
+              <p>We do physical therapy and massage and chiropractic and also nutrition and cupping and dry needling and stretching and wellness coaching and personal training and much much more for you and your family members and friends too!</p>
+              <p style="color:#cc0000;font-weight:bold;">SCROLL DOWN FOR MORE INFO. UNDER CONSTRUCTION.</p>
+              <p style="background:#ffff00;">CLICK ANY LINK BELOW TO LEARN MORE:</p>
+              <div class="links">
+                <a href="#">Home</a> | <a href="#">About Us</a> | <a href="#">Services</a> |
+                <a href="#">More Services</a> | <a href="#">Other Services</a> | <a href="#">Contact</a> |
+                <a href="#">Hours</a> | <a href="#">Location</a> | <a href="#">FAQ</a> | <a href="#">Blog</a>
+              </div>
+              <div class="hitcounter">Visitors: 000042</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AFTER -->
+        <div class="panel after">
+          <div class="panel-label">✅ After</div>
+          <div class="panel-body">
+            <div class="good-home">
+              <div class="gh-brand">Wellness<span>Zone</span></div>
+              <h3>Feel better, move freely, live well.</h3>
+              <p>Expert physical therapy and massage care, tailored to you. Same-week appointments available.</p>
+              <a class="mini-btn" href="#">Book Your First Visit</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="tab-panel" id="ex-contact">
+        <div class="section-head">
+          <span class="section-num">03 — Contact &amp; Lead Capture</span>
+        <h2>Make it effortless to reach you</h2>
+        <p>A phone number buried in text loses leads. A simple form captures them 24/7.</p>
+      </div>
+
+      <div class="compare">
+        <!-- BEFORE -->
+        <div class="panel before">
+          <div class="panel-label">❌ Before</div>
+          <div class="panel-body">
+            <div class="bad bad-contact">
+              <p>CONTACT US:</p>
+              <p>Call us at 555-1234 or email us at info@business.com</p>
+              <p>(we check email sometimes)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AFTER -->
+        <div class="panel after">
+          <div class="panel-label">✅ After</div>
+          <div class="panel-body">
+            <form class="good-form">
+              <h3>Get in touch</h3>
+              <div class="field">
+                <label for="c-name">Name</label>
+                <input id="c-name" type="text" placeholder="Jane Doe" />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="c-email">Email</label>
+                  <input id="c-email" type="email" placeholder="jane@email.com" />
+                </div>
+                <div class="field">
+                  <label for="c-phone">Phone</label>
+                  <input id="c-phone" type="tel" placeholder="(555) 123-4567" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="c-msg">Message</label>
+                <textarea id="c-msg" placeholder="How can we help you?"></textarea>
+              </div>
+              <button class="form-btn" type="button">Send Message</button>
+              <p class="form-note">⚡ <strong>We'll respond within 1 hour</strong> during business hours.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="tab-panel" id="ex-booking">
+        <div class="section-head">
+          <span class="section-num">04 — Online Booking</span>
+        <h2>Let clients book in seconds</h2>
+        <p>"Call during business hours" is friction. Instant online booking wins the appointment.</p>
+      </div>
+
+      <div class="compare">
+        <!-- BEFORE -->
+        <div class="panel before">
+          <div class="panel-label">❌ Before</div>
+          <div class="panel-body">
+            <div class="bad bad-booking">
+              <p>BOOKING:</p>
+              <p>To book an appointment please call during business hours Monday to Friday 9am-5pm.</p>
+              <p>(Closed for lunch 12-1. Please leave a voicemail and we will call you back.)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AFTER -->
+        <div class="panel after">
+          <div class="panel-label">✅ After</div>
+          <div class="panel-body">
+            <form class="good-form">
+              <h3>Book an appointment</h3>
+              <div class="field">
+                <label for="b-service">Select service</label>
+                <select id="b-service">
+                  <option>Physical Therapy — 60 min</option>
+                  <option>Massage Therapy — 60 min</option>
+                  <option>Chiropractic Adjustment — 30 min</option>
+                  <option>Wellness Consultation — 45 min</option>
+                </select>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="b-date">Pick a date</label>
+                  <input id="b-date" type="date" />
+                </div>
+                <div class="field">
+                  <label for="b-time">Pick a time</label>
+                  <select id="b-time">
+                    <option>9:00 AM</option>
+                    <option>10:30 AM</option>
+                    <option>1:00 PM</option>
+                    <option>2:30 PM</option>
+                    <option>4:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <button class="form-btn" type="button">Book Now</button>
+              <p class="form-note">✅ Instant confirmation — no phone tag required.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="tab-panel" id="ex-mobile">
+        <div class="section-head">
+          <span class="section-num">05 — Mobile Friendly</span>
+        <h2>Look great on every phone</h2>
+        <p>Most wellness searches happen on mobile. A cramped layout costs you the visit.</p>
+      </div>
+
+      <div class="compare">
+        <!-- BEFORE -->
+        <div class="panel before">
+          <div class="panel-label">❌ Before</div>
+          <div class="panel-body">
+            <div class="bad-mobile-scroll">
+              <div class="bad-mobile">
+                <h3>Welcome To Our Wellness Center Homepage!!!</h3>
+                <p>We offer physical therapy, massage, chiropractic care, nutrition coaching and more services daily.</p>
+                <p>Please read all of the important information below carefully before you decide to contact us today.</p>
+                <div class="row">
+                  <button class="tiny-btn">Home</button>
+                  <button class="tiny-btn">About</button>
+                  <button class="tiny-btn">Services</button>
+                  <button class="tiny-btn">Booking</button>
+                  <button class="tiny-btn">Contact Us Now</button>
+                </div>
+                <p>Call 555-1234 (tap number is too small to press on your phone screen).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AFTER -->
+        <div class="panel after">
+          <div class="panel-label">✅ After</div>
+          <div class="panel-body">
+            <div class="good-mobile-frame">
+              <div class="good-mobile-screen">
+                <div class="gm-top">WellnessZone</div>
+                <div class="gm-body">
+                  <h4>Feel better, starting today.</h4>
+                  <p>Same-week appointments with local experts.</p>
+                  <a class="gm-btn" href="#">Book Now</a>
+                  <a class="gm-btn alt" href="#">Call Us</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FULL TRANSFORMATION CASE STUDY ===================== -->
+  <section class="case-study" id="case-study">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num">Case Study — North Shore Wellness &amp; PT</span>
+        <h2>See a Full Website Transformation</h2>
+        <p>Here's what we built for a real local wellness business — and what their old site looked like before.</p>
+      </div>
+
+      <!-- FILTER BAR -->
+      <div class="cs-filter-bar" role="tablist" aria-label="Jump to a section">
+        <button class="filter-btn active" data-target="all">All</button>
+        <button class="filter-btn" data-target="cs-design">Design</button>
+        <button class="filter-btn" data-target="cs-testimonials">Testimonials</button>
+        <button class="filter-btn" data-target="cs-contact">Contact Form</button>
+        <button class="filter-btn" data-target="cs-booking">Booking</button>
+        <button class="filter-btn" data-target="cs-mobile">Mobile</button>
+      </div>
+
+      <!-- 1. HERO / DESIGN -->
+      <div class="cs-row" id="cs-design" data-filter="design">
+        <span class="cs-tag">Design</span>
+        <h3 class="cs-title">Homepage &amp; First Impression</h3>
+        <div class="compare">
+          <div class="panel before">
+            <div class="panel-label">❌ Before</div>
+            <div class="panel-body" style="padding:0;">
+              <div class="browser-frame old">
+                <div class="browser-bar">
+                  <div class="browser-dots"><span></span><span></span><span></span></div>
+                  <div class="browser-url">northshorewellness.geocities.com/home</div>
+                </div>
+                <div class="browser-body plain">
+                  <div class="bad-home">
+                    <div class="logo">~ NoRtH sHoRe WeLLnEsS ~</div>
+                    <div class="fake-marquee">*** BEST PHYSICAL THERAPY IN TOWN!! WALK INS WELCOME!! ***</div>
+                    <h1>Welcome 2 Our Wellness And PT Center Official Homepage!!!</h1>
+                    <p>We do physical therapy, massage, chiropractic, dry needling, cupping, taping, nutrition, stretching, wellness coaching, personal training and so so much more for you!!</p>
+                    <p style="color:#cc0000;font-weight:bold;">PLEASE READ EVERYTHING BELOW. SITE UNDER CONSTRUCTION.</p>
+                    <div class="links">
+                      <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Services</a> |
+                      <a href="#">More</a> | <a href="#">Hours</a> | <a href="#">Contact</a>
+                    </div>
+                    <div class="hitcounter">Visitors: 000108</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel after">
+            <div class="panel-label">✅ After</div>
+            <div class="panel-body" style="padding:0;">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <div class="browser-dots"><span></span><span></span><span></span></div>
+                  <div class="browser-url">🔒 northshorewellnesspt.com</div>
+                </div>
+                <div class="browser-body">
+                  <div class="good-home">
+                    <div class="gh-brand">North Shore <span>Wellness &amp; PT</span></div>
+                    <h3>Feel Better. Move Better. Live Better.</h3>
+                    <p>Expert physical therapy and wellness care, built around your goals and your schedule.</p>
+                    <a class="mini-btn" href="#">Book a Free Consultation</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="cs-value"><strong>First impressions matter.</strong> A clean professional design builds trust instantly and keeps visitors on your page longer.</p>
+      </div>
+
+      <!-- 2. TESTIMONIALS -->
+      <div class="cs-row" id="cs-testimonials" data-filter="testimonials">
+        <span class="cs-tag">Testimonials</span>
+        <h3 class="cs-title">Reviews &amp; Social Proof</h3>
+        <div class="compare">
+          <div class="panel before">
+            <div class="panel-label">❌ Before</div>
+            <div class="panel-body">
+              <div class="bad bad-testimonial">
+                <p>REVIEWS:</p>
+                <p>Great place! - Bob</p>
+                <p>they fixed my knee thanks - donna</p>
+                <p>5 stars good ppl would go again also the front desk lady is nice - anonymous user</p>
+                <p>helped my back a lot - T</p>
+              </div>
+            </div>
+          </div>
+          <div class="panel after">
+            <div class="panel-label">✅ After</div>
+            <div class="panel-body">
+              <div class="good-testimonials">
+                <div class="t-card">
+                  <div class="t-stars">★★★★★</div>
+                  <p class="t-quote">"After my knee surgery, this team got me back to running in 10 weeks. Incredible care."</p>
+                  <div class="t-person">
+                    <div class="t-avatar">RB</div>
+                    <div><div class="t-name">Robert Brennan</div><div class="t-role">PT Patient</div></div>
+                  </div>
+                </div>
+                <div class="t-card">
+                  <div class="t-stars">★★★★★</div>
+                  <p class="t-quote">"Friendly, professional, and they actually explain what they're doing. Highly recommend."</p>
+                  <div class="t-person">
+                    <div class="t-avatar">DK</div>
+                    <div><div class="t-name">Donna Kelly</div><div class="t-role">Wellness Client</div></div>
+                  </div>
+                </div>
+                <div class="t-card">
+                  <div class="t-stars">★★★★★</div>
+                  <p class="t-quote">"Years of back pain, gone. I only wish I'd come here sooner."</p>
+                  <div class="t-person">
+                    <div class="t-avatar">TS</div>
+                    <div><div class="t-name">Tom Sullivan</div><div class="t-role">Chiropractic Patient</div></div>
+                  </div>
+                </div>
+                <div class="t-card">
+                  <div class="t-stars">★★★★★</div>
+                  <p class="t-quote">"Booking online was a breeze and every visit runs on time. Truly a 5-star practice."</p>
+                  <div class="t-person">
+                    <div class="t-avatar">LN</div>
+                    <div><div class="t-name">Lisa Nguyen</div><div class="t-role">Massage Client</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="cs-value"><strong>92% of consumers read reviews before booking.</strong> A clean testimonial gallery turns happy clients into your best marketing tool.</p>
+      </div>
+
+      <!-- 3. CONTACT FORM -->
+      <div class="cs-row" id="cs-contact" data-filter="contact">
+        <span class="cs-tag">Contact Form</span>
+        <h3 class="cs-title">Getting In Touch</h3>
+        <div class="compare">
+          <div class="panel before">
+            <div class="panel-label">❌ Before</div>
+            <div class="panel-body">
+              <div class="bad bad-contact">
+                <p>CONTACT:</p>
+                <p>Email: info@northshorewellness.com</p>
+                <p>Phone: 555-0142</p>
+                <p>(we try to check messages weekly)</p>
+              </div>
+            </div>
+          </div>
+          <div class="panel after">
+            <div class="panel-label">✅ After</div>
+            <div class="panel-body">
+              <form class="good-form">
+                <h3>Send us a message</h3>
+                <div class="field">
+                  <label for="ns-name">Name</label>
+                  <input id="ns-name" type="text" placeholder="Jane Doe" />
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ns-email">Email</label>
+                    <input id="ns-email" type="email" placeholder="jane@email.com" />
+                  </div>
+                  <div class="field">
+                    <label for="ns-phone">Phone</label>
+                    <input id="ns-phone" type="tel" placeholder="(555) 123-4567" />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="ns-service">Service</label>
+                  <select id="ns-service">
+                    <option>Physical Therapy</option>
+                    <option>Massage Therapy</option>
+                    <option>Chiropractic Care</option>
+                    <option>Wellness Coaching</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="ns-msg">Message</label>
+                  <textarea id="ns-msg" placeholder="How can we help you?"></textarea>
+                </div>
+                <button class="form-btn" type="button">Send Message</button>
+                <p class="form-note">⚡ <strong>We respond within 1 hour</strong> during business hours.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+        <p class="cs-value"><strong>Every unanswered inquiry is lost revenue.</strong> An instant notification system means you never miss a lead again.</p>
+      </div>
+
+      <!-- 4. BOOKING -->
+      <div class="cs-row" id="cs-booking" data-filter="booking">
+        <span class="cs-tag">Booking</span>
+        <h3 class="cs-title">Scheduling An Appointment</h3>
+        <div class="compare">
+          <div class="panel before">
+            <div class="panel-label">❌ Before</div>
+            <div class="panel-body">
+              <div class="bad bad-booking">
+                <p>TO BOOK:</p>
+                <p>Call to book during business hours, Monday to Friday 9am to 5pm.</p>
+                <p>(Phones are busy at lunch. Please try again later or leave a message.)</p>
+              </div>
+            </div>
+          </div>
+          <div class="panel after">
+            <div class="panel-label">✅ After</div>
+            <div class="panel-body">
+              <form class="good-form">
+                <h3>Book online in seconds</h3>
+                <div class="field">
+                  <label for="ns-bservice">Select service</label>
+                  <select id="ns-bservice">
+                    <option>Physical Therapy — 60 min</option>
+                    <option>Massage Therapy — 60 min</option>
+                    <option>Chiropractic Adjustment — 30 min</option>
+                    <option>Free Consultation — 20 min</option>
+                  </select>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ns-bdate">Pick a date</label>
+                    <input id="ns-bdate" type="date" />
+                  </div>
+                  <div class="field">
+                    <label for="ns-btime">Pick a time</label>
+                    <select id="ns-btime">
+                      <option>9:00 AM</option>
+                      <option>10:30 AM</option>
+                      <option>1:00 PM</option>
+                      <option>3:00 PM</option>
+                      <option>4:30 PM</option>
+                    </select>
+                  </div>
+                </div>
+                <button class="form-btn" type="button">Book Now</button>
+                <p class="form-note">✅ Instant confirmation — no phone tag required.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+        <p class="cs-value"><strong>Clients want to book on their schedule, not yours.</strong> Online booking removes friction and fills your calendar automatically.</p>
+      </div>
+
+      <!-- 5. MOBILE -->
+      <div class="cs-row" id="cs-mobile" data-filter="mobile">
+        <span class="cs-tag">Mobile</span>
+        <h3 class="cs-title">On A Phone</h3>
+        <div class="compare">
+          <div class="panel before">
+            <div class="panel-label">❌ Before</div>
+            <div class="panel-body">
+              <div class="bad-mobile-scroll">
+                <div class="bad-mobile">
+                  <h3>Welcome To North Shore Wellness And PT Center!!!</h3>
+                  <p>We offer physical therapy, massage, chiropractic care, nutrition coaching and much more every day.</p>
+                  <p>Please read all important information below before you decide to contact our office today.</p>
+                  <div class="row">
+                    <button class="tiny-btn">Home</button>
+                    <button class="tiny-btn">About</button>
+                    <button class="tiny-btn">Services</button>
+                    <button class="tiny-btn">Booking</button>
+                    <button class="tiny-btn">Contact Us Now</button>
+                  </div>
+                  <p>Call 555-0142 (this text runs right off the edge of your phone screen).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel after">
+            <div class="panel-label">✅ After</div>
+            <div class="panel-body">
+              <div class="good-mobile-frame">
+                <div class="good-mobile-screen">
+                  <div class="gm-top">North Shore Wellness</div>
+                  <div class="gm-body">
+                    <h4>Feel Better. Move Better.</h4>
+                    <p>Same-week appointments with local PT experts.</p>
+                    <a class="gm-btn" href="#">Book a Free Consult</a>
+                    <a class="gm-btn alt" href="#">Call Us</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="cs-value"><strong>Over 60% of web traffic is mobile.</strong> If your site breaks on phone, you're losing more than half your potential clients.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2>Ready to upgrade your website?</h2>
+      <a class="btn" href="https://brickleyautomations.com">Contact Luke at Brickley Automations</a>
+      <p class="foot-note">Serving wellness businesses across North Reading, Reading, Andover, Burlington, and surrounding towns.</p>
+      <div class="foot-brand">
+        <strong>Brickley Automations</strong> — Websites &amp; automation for local wellness businesses.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== TABS + FILTER (vanilla JS) ===================== -->
+  <script>
+    // --- Examples section: tabbed before/after ---
+    (function () {
+      var tabBtns = document.querySelectorAll('.tab-btn');
+      var panels = document.querySelectorAll('.tab-panel');
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-tab');
+          tabBtns.forEach(function (b) { b.classList.remove('active'); });
+          panels.forEach(function (p) { p.classList.remove('active'); });
+          btn.classList.add('active');
+          var panel = document.getElementById(id);
+          if (panel) panel.classList.add('active');
+        });
+      });
+    })();
+
+    // --- Case study: filter rows (show only the selected topic) ---
+    (function () {
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var rows = document.querySelectorAll('.cs-row');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-target');
+          filterBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+
+          rows.forEach(function (row) {
+            if (target === 'all' || row.id === target) {
+              row.classList.remove('cs-hidden');
+            } else {
+              row.classList.add('cs-hidden');
+            }
+          });
+
+          // keep the section header in view so it never feels lost
+          var cs = document.getElementById('case-study');
+          if (cs) cs.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
