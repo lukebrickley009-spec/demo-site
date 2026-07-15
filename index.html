@@ -691,6 +691,60 @@
     .cs-row.cs-hidden { display: none; }
 
     /* ============================================================
+       SERVICES  (Discover Our Transformative Solutions)
+       ============================================================ */
+    .services {
+      background: var(--white);
+      padding: 84px 0 92px;
+      border-top: 1px solid var(--line);
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 48px;
+    }
+    .svc-card {
+      background: linear-gradient(180deg, #ffffff, #f7f9fd);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px 24px;
+      box-shadow: 0 4px 14px rgba(11,31,58,0.05);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .svc-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: #cfe1fb;
+    }
+    .svc-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--accent) 100%);
+      margin-bottom: 18px;
+    }
+    .svc-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+      margin: 0 0 8px;
+    }
+    .svc-card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    .services-cta {
+      text-align: center;
+      margin-top: 48px;
+    }
+
+    /* ============================================================
        RESPONSIVE
        ============================================================ */
     @media (max-width: 760px) {
@@ -728,6 +782,13 @@
       }
       .cs-filter-bar::-webkit-scrollbar { display: none; }
       .filter-btn { flex: 0 0 auto; }
+
+      .services-grid { grid-template-columns: 1fr; gap: 16px; }
+      .services { padding: 60px 0 70px; }
+    }
+
+    @media (min-width: 761px) and (max-width: 1000px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
     }
   </style>
 </head>
@@ -754,303 +815,65 @@
     </div>
   </section>
 
-  <!-- ===================== WHAT WE CAN BUILD (tabbed) ===================== -->
-  <section class="section" id="examples">
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services" id="services">
     <div class="wrap">
       <div class="section-head">
-        <span class="section-num">What We Can Build</span>
-        <h2>Five upgrades, side by side</h2>
-        <p>Tap a category to see the before &amp; after — no endless scrolling.</p>
+        <span class="section-num">What We Offer</span>
+        <h2>Discover Our Transformative Solutions</h2>
+        <p>Everything a local wellness business needs to attract, convert, and keep more clients — built and automated for you.</p>
       </div>
 
-      <div class="tabs" role="tablist" aria-label="Example categories">
-        <button class="tab-btn active" data-tab="ex-testimonials">Testimonials</button>
-        <button class="tab-btn" data-tab="ex-design">Website Design</button>
-        <button class="tab-btn" data-tab="ex-contact">Contact Form</button>
-        <button class="tab-btn" data-tab="ex-booking">Booking</button>
-        <button class="tab-btn" data-tab="ex-mobile">Mobile</button>
-      </div>
-
-      <div class="tab-panel active" id="ex-testimonials">
-        <div class="section-head">
-          <span class="section-num">01 — Testimonials</span>
-        <h2>Turn happy clients into trust</h2>
-        <p>A wall of plain text gets ignored. Structured social proof builds instant credibility.</p>
-      </div>
-
-      <div class="compare">
-        <!-- BEFORE -->
-        <div class="panel before">
-          <div class="panel-label">❌ Before</div>
-          <div class="panel-body">
-            <div class="bad bad-testimonial">
-              <p>Great service! - John</p>
-              <p>they were really good i liked it a lot would recommend to anyone thanks so much - sarah m</p>
-              <p>Good.</p>
-              <p>very professional and nice people 5 stars!!! call them - Mike T. also the parking was easy</p>
-              <p>i felt better after - anonymous</p>
-            </div>
-          </div>
+      <div class="services-grid">
+        <div class="svc-card">
+          <div class="svc-icon">📥</div>
+          <h3>Automated Lead Capture</h3>
+          <p>Tailored contact forms and lead-capture systems that instantly notify you the moment a new inquiry comes in.</p>
         </div>
-
-        <!-- AFTER -->
-        <div class="panel after">
-          <div class="panel-label">✅ After</div>
-          <div class="panel-body">
-            <div class="good-testimonials">
-              <div class="t-card">
-                <div class="t-stars">★★★★★</div>
-                <p class="t-quote">"Six weeks of back pain gone. The team actually listened and built a plan around my schedule."</p>
-                <div class="t-person">
-                  <div class="t-avatar">JD</div>
-                  <div>
-                    <div class="t-name">John Delaney</div>
-                    <div class="t-role">Physical Therapy Patient</div>
-                  </div>
-                </div>
-              </div>
-              <div class="t-card">
-                <div class="t-stars">★★★★★</div>
-                <p class="t-quote">"Booking was easy and I was seen on time. Genuinely the best care I've had in years."</p>
-                <div class="t-person">
-                  <div class="t-avatar">SM</div>
-                  <div>
-                    <div class="t-name">Sarah Martinez</div>
-                    <div class="t-role">Massage Therapy Client</div>
-                  </div>
-                </div>
-              </div>
-              <div class="t-card">
-                <div class="t-stars">★★★★★</div>
-                <p class="t-quote">"Professional from the first visit. My mobility has improved more than I expected."</p>
-                <div class="t-person">
-                  <div class="t-avatar">MT</div>
-                  <div>
-                    <div class="t-name">Mike Thompson</div>
-                    <div class="t-role">Chiropractic Patient</div>
-                  </div>
-                </div>
-              </div>
-              <div class="t-card">
-                <div class="t-stars">★★★★★</div>
-                <p class="t-quote">"Warm, knowledgeable, and thorough. I've already referred two friends."</p>
-                <div class="t-person">
-                  <div class="t-avatar">EP</div>
-                  <div>
-                    <div class="t-name">Emily Parker</div>
-                    <div class="t-role">Wellness Client</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="svc-card">
+          <div class="svc-icon">⭐</div>
+          <h3>AI-Driven Testimonials Management</h3>
+          <p>Systems that automatically gather and showcase client reviews, building credibility and trust on autopilot.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">🎨</div>
+          <h3>Custom Website Design</h3>
+          <p>Clean, responsive, modern layouts designed from the ground up to turn visitors into booked clients.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">📅</div>
+          <h3>Online Booking Integrations</h3>
+          <p>Easy-to-use scheduling systems that streamline customer bookings and remove friction from every appointment.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">💬</div>
+          <h3>Personalized Client Interactions</h3>
+          <p>Automated email and messaging follow-ups that nurture relationships and keep your clients coming back.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">🔍</div>
+          <h3>SEO Optimization</h3>
+          <p>Optimize your site to rank higher in search engines and draw a steady stream of organic local traffic.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">📱</div>
+          <h3>Mobile Optimization</h3>
+          <p>Fully responsive sites that look and function beautifully on every phone, for a seamless user experience.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">📊</div>
+          <h3>Data Analytics Integration</h3>
+          <p>Analytics dashboards so you can track visitor behavior and make confident, informed business decisions.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">🔔</div>
+          <h3>Automated Reminders &amp; Notifications</h3>
+          <p>Appointment reminders and follow-up notifications that reduce no-shows and keep clients engaged.</p>
         </div>
       </div>
-      </div>
 
-      <div class="tab-panel" id="ex-design">
-        <div class="section-head">
-          <span class="section-num">02 — Website Design</span>
-        <h2>A homepage that earns the click</h2>
-        <p>Cluttered, dated pages push people away. Clean hierarchy points them to one clear action.</p>
-      </div>
-
-      <div class="compare">
-        <!-- BEFORE -->
-        <div class="panel before">
-          <div class="panel-label">❌ Before</div>
-          <div class="panel-body">
-            <div class="bad-home">
-              <div class="logo">~*~ Wellness Zone ~*~</div>
-              <div class="fake-marquee">*** WELCOME TO OUR WEBSITE!!! WE ARE THE BEST IN TOWN CALL NOW ***</div>
-              <h1>Welcome To Our Health And Wellness Center Website Homepage!!</h1>
-              <p>We do physical therapy and massage and chiropractic and also nutrition and cupping and dry needling and stretching and wellness coaching and personal training and much much more for you and your family members and friends too!</p>
-              <p style="color:#cc0000;font-weight:bold;">SCROLL DOWN FOR MORE INFO. UNDER CONSTRUCTION.</p>
-              <p style="background:#ffff00;">CLICK ANY LINK BELOW TO LEARN MORE:</p>
-              <div class="links">
-                <a href="#">Home</a> | <a href="#">About Us</a> | <a href="#">Services</a> |
-                <a href="#">More Services</a> | <a href="#">Other Services</a> | <a href="#">Contact</a> |
-                <a href="#">Hours</a> | <a href="#">Location</a> | <a href="#">FAQ</a> | <a href="#">Blog</a>
-              </div>
-              <div class="hitcounter">Visitors: 000042</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- AFTER -->
-        <div class="panel after">
-          <div class="panel-label">✅ After</div>
-          <div class="panel-body">
-            <div class="good-home">
-              <div class="gh-brand">Wellness<span>Zone</span></div>
-              <h3>Feel better, move freely, live well.</h3>
-              <p>Expert physical therapy and massage care, tailored to you. Same-week appointments available.</p>
-              <a class="mini-btn" href="#">Book Your First Visit</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      </div>
-
-      <div class="tab-panel" id="ex-contact">
-        <div class="section-head">
-          <span class="section-num">03 — Contact &amp; Lead Capture</span>
-        <h2>Make it effortless to reach you</h2>
-        <p>A phone number buried in text loses leads. A simple form captures them 24/7.</p>
-      </div>
-
-      <div class="compare">
-        <!-- BEFORE -->
-        <div class="panel before">
-          <div class="panel-label">❌ Before</div>
-          <div class="panel-body">
-            <div class="bad bad-contact">
-              <p>CONTACT US:</p>
-              <p>Call us at 555-1234 or email us at info@business.com</p>
-              <p>(we check email sometimes)</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- AFTER -->
-        <div class="panel after">
-          <div class="panel-label">✅ After</div>
-          <div class="panel-body">
-            <form class="good-form">
-              <h3>Get in touch</h3>
-              <div class="field">
-                <label for="c-name">Name</label>
-                <input id="c-name" type="text" placeholder="Jane Doe" />
-              </div>
-              <div class="field-row">
-                <div class="field">
-                  <label for="c-email">Email</label>
-                  <input id="c-email" type="email" placeholder="jane@email.com" />
-                </div>
-                <div class="field">
-                  <label for="c-phone">Phone</label>
-                  <input id="c-phone" type="tel" placeholder="(555) 123-4567" />
-                </div>
-              </div>
-              <div class="field">
-                <label for="c-msg">Message</label>
-                <textarea id="c-msg" placeholder="How can we help you?"></textarea>
-              </div>
-              <button class="form-btn" type="button">Send Message</button>
-              <p class="form-note">⚡ <strong>We'll respond within 1 hour</strong> during business hours.</p>
-            </form>
-          </div>
-        </div>
-      </div>
-      </div>
-
-      <div class="tab-panel" id="ex-booking">
-        <div class="section-head">
-          <span class="section-num">04 — Online Booking</span>
-        <h2>Let clients book in seconds</h2>
-        <p>"Call during business hours" is friction. Instant online booking wins the appointment.</p>
-      </div>
-
-      <div class="compare">
-        <!-- BEFORE -->
-        <div class="panel before">
-          <div class="panel-label">❌ Before</div>
-          <div class="panel-body">
-            <div class="bad bad-booking">
-              <p>BOOKING:</p>
-              <p>To book an appointment please call during business hours Monday to Friday 9am-5pm.</p>
-              <p>(Closed for lunch 12-1. Please leave a voicemail and we will call you back.)</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- AFTER -->
-        <div class="panel after">
-          <div class="panel-label">✅ After</div>
-          <div class="panel-body">
-            <form class="good-form">
-              <h3>Book an appointment</h3>
-              <div class="field">
-                <label for="b-service">Select service</label>
-                <select id="b-service">
-                  <option>Physical Therapy — 60 min</option>
-                  <option>Massage Therapy — 60 min</option>
-                  <option>Chiropractic Adjustment — 30 min</option>
-                  <option>Wellness Consultation — 45 min</option>
-                </select>
-              </div>
-              <div class="field-row">
-                <div class="field">
-                  <label for="b-date">Pick a date</label>
-                  <input id="b-date" type="date" />
-                </div>
-                <div class="field">
-                  <label for="b-time">Pick a time</label>
-                  <select id="b-time">
-                    <option>9:00 AM</option>
-                    <option>10:30 AM</option>
-                    <option>1:00 PM</option>
-                    <option>2:30 PM</option>
-                    <option>4:00 PM</option>
-                  </select>
-                </div>
-              </div>
-              <button class="form-btn" type="button">Book Now</button>
-              <p class="form-note">✅ Instant confirmation — no phone tag required.</p>
-            </form>
-          </div>
-        </div>
-      </div>
-      </div>
-
-      <div class="tab-panel" id="ex-mobile">
-        <div class="section-head">
-          <span class="section-num">05 — Mobile Friendly</span>
-        <h2>Look great on every phone</h2>
-        <p>Most wellness searches happen on mobile. A cramped layout costs you the visit.</p>
-      </div>
-
-      <div class="compare">
-        <!-- BEFORE -->
-        <div class="panel before">
-          <div class="panel-label">❌ Before</div>
-          <div class="panel-body">
-            <div class="bad-mobile-scroll">
-              <div class="bad-mobile">
-                <h3>Welcome To Our Wellness Center Homepage!!!</h3>
-                <p>We offer physical therapy, massage, chiropractic care, nutrition coaching and more services daily.</p>
-                <p>Please read all of the important information below carefully before you decide to contact us today.</p>
-                <div class="row">
-                  <button class="tiny-btn">Home</button>
-                  <button class="tiny-btn">About</button>
-                  <button class="tiny-btn">Services</button>
-                  <button class="tiny-btn">Booking</button>
-                  <button class="tiny-btn">Contact Us Now</button>
-                </div>
-                <p>Call 555-1234 (tap number is too small to press on your phone screen).</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- AFTER -->
-        <div class="panel after">
-          <div class="panel-label">✅ After</div>
-          <div class="panel-body">
-            <div class="good-mobile-frame">
-              <div class="good-mobile-screen">
-                <div class="gm-top">WellnessZone</div>
-                <div class="gm-body">
-                  <h4>Feel better, starting today.</h4>
-                  <p>Same-week appointments with local experts.</p>
-                  <a class="gm-btn" href="#">Book Now</a>
-                  <a class="gm-btn alt" href="#">Call Us</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <div class="services-cta">
+        <a class="btn" href="https://brickleyautomations.com">Get These For Your Business</a>
       </div>
     </div>
   </section>
@@ -1059,9 +882,9 @@
   <section class="case-study" id="case-study">
     <div class="wrap">
       <div class="section-head">
-        <span class="section-num">Case Study — North Shore Wellness &amp; PT</span>
+        <span class="section-num">Sample Example — North Shore Wellness &amp; PT</span>
         <h2>See a Full Website Transformation</h2>
-        <p>Here's what we built for a real local wellness business — and what their old site looked like before.</p>
+        <p>This is a sample example (not a real client) showing the kind of before-and-after transformation we build for local wellness businesses.</p>
       </div>
 
       <!-- FILTER BAR -->
@@ -1360,23 +1183,6 @@
 
   <!-- ===================== TABS + FILTER (vanilla JS) ===================== -->
   <script>
-    // --- Examples section: tabbed before/after ---
-    (function () {
-      var tabBtns = document.querySelectorAll('.tab-btn');
-      var panels = document.querySelectorAll('.tab-panel');
-
-      tabBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var id = btn.getAttribute('data-tab');
-          tabBtns.forEach(function (b) { b.classList.remove('active'); });
-          panels.forEach(function (p) { p.classList.remove('active'); });
-          btn.classList.add('active');
-          var panel = document.getElementById(id);
-          if (panel) panel.classList.add('active');
-        });
-      });
-    })();
-
     // --- Case study: filter rows (show only the selected topic) ---
     (function () {
       var filterBtns = document.querySelectorAll('.filter-btn');
