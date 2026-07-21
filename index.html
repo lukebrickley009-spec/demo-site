@@ -12,8 +12,8 @@
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brickley Automations — See What We Can Build For Your Business</title>
-  <meta name="description" content="Real before-and-after examples of how Brickley Automations transforms local wellness websites — testimonials, design, lead capture, online booking, and mobile." />
+  <title>Brickley Automations — See How Your Website Can Capture More Leads</title>
+  <meta name="description" content="Before-and-after examples showing how local service businesses can turn more website visitors into inquiries, faster responses, and booked customers." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -691,7 +691,41 @@
     .cs-row.cs-hidden { display: none; }
 
     /* ============================================================
-       SERVICES  (Discover Our Transformative Solutions)
+       RESPONSE / NOTIFICATION MOCK
+       ============================================================ */
+    .notif-wrap { display: block; }
+    .notif-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-left: 4px solid #1e8f52;
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: 0 6px 18px rgba(11,31,58,0.08);
+    }
+    .notif-icon {
+      width: 44px; height: 44px; flex-shrink: 0;
+      border-radius: 12px;
+      display: grid; place-items: center;
+      font-size: 1.3rem;
+      background: #e7f7ee;
+    }
+    .notif-title { font-weight: 800; color: var(--navy); font-size: 0.98rem; }
+    .notif-meta { font-size: 0.82rem; color: var(--muted); }
+    .notif-time {
+      margin-left: auto; align-self: flex-start;
+      font-size: 0.76rem; font-weight: 700; color: #1e8f52; white-space: nowrap;
+    }
+    .notif-line {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.92rem; color: var(--ink);
+      margin: 16px 0 18px;
+    }
+
+    /* ============================================================
+       SERVICES  (Core ways your website creates opportunities)
        ============================================================ */
     .services {
       background: var(--white);
@@ -808,9 +842,9 @@
   <!-- ===================== HERO ===================== -->
   <section class="hero">
     <div class="wrap">
-      <span class="eyebrow">For Local Wellness Businesses</span>
-      <h1>See exactly what we can build for your business</h1>
-      <p class="sub">Real examples of how we transform local wellness websites.</p>
+      <span class="eyebrow">For Local Service Businesses</span>
+      <h1>See How Your Website Can Capture More Leads</h1>
+      <p class="sub">Before-and-after examples showing how local service businesses can turn more visitors into real inquiries, faster responses, and booked customers.</p>
       <a class="btn" href="https://brickleyautomations.com">Get This For Your Business</a>
     </div>
   </section>
@@ -819,9 +853,9 @@
   <section class="services" id="services">
     <div class="wrap">
       <div class="section-head">
-        <span class="section-num">What We Offer</span>
-        <h2>Discover Our Transformative Solutions</h2>
-        <p>Everything a local wellness business needs to attract, convert, and keep more clients — built and automated for you.</p>
+        <span class="section-num">How We Help</span>
+        <h2>Core Ways Your Website Can Create More Opportunities</h2>
+        <p>Lead capture first — extra improvements when they make sense. Simple, focused upgrades that help a local service business turn more visitors into inquiries, faster responses, and booked customers.</p>
       </div>
 
       <div class="services-grid">
@@ -832,8 +866,8 @@
         </div>
         <div class="svc-card">
           <div class="svc-icon">⭐</div>
-          <h3>AI-Driven Testimonials Management</h3>
-          <p>Systems that automatically gather and showcase client reviews, building credibility and trust on autopilot.</p>
+          <h3>Testimonials &amp; Trust Building</h3>
+          <p>Gather and showcase real client reviews so new visitors feel confident reaching out and contacting you.</p>
         </div>
         <div class="svc-card">
           <div class="svc-icon">🎨</div>
@@ -867,8 +901,8 @@
         </div>
         <div class="svc-card">
           <div class="svc-icon">🔔</div>
-          <h3>Automated Reminders &amp; Notifications</h3>
-          <p>Appointment reminders and follow-up notifications that reduce no-shows and keep clients engaged.</p>
+          <h3>Fast-Response Notifications</h3>
+          <p>Instant alerts the moment a new inquiry arrives — plus reminders and follow-ups that keep clients engaged.</p>
         </div>
       </div>
 
@@ -878,82 +912,179 @@
     </div>
   </section>
 
-  <!-- ===================== FULL TRANSFORMATION CASE STUDY ===================== -->
+  <!-- ===================== FULL LEAD-CAPTURE TRANSFORMATION ===================== -->
   <section class="case-study" id="case-study">
     <div class="wrap">
       <div class="section-head">
         <span class="section-num">Sample Example — North Shore Wellness &amp; PT</span>
-        <h2>See a Full Website Transformation</h2>
-        <p>This is a sample example (not a real client) showing the kind of before-and-after transformation we build for local wellness businesses.</p>
+        <h2>See a Full Lead-Capture Website Transformation</h2>
+        <p>A simple example of how a local service business website can guide visitors toward contacting, booking, and trusting the business.</p>
       </div>
 
       <!-- FILTER BAR -->
       <div class="cs-filter-bar" role="tablist" aria-label="Jump to a section">
         <button class="filter-btn active" data-target="all">All</button>
-        <button class="filter-btn" data-target="cs-design">Design</button>
-        <button class="filter-btn" data-target="cs-testimonials">Testimonials</button>
-        <button class="filter-btn" data-target="cs-contact">Contact Form</button>
+        <button class="filter-btn" data-target="cs-leadcapture">Lead Capture</button>
+        <button class="filter-btn" data-target="cs-response">Response</button>
         <button class="filter-btn" data-target="cs-booking">Booking</button>
+        <button class="filter-btn" data-target="cs-trust">Trust</button>
         <button class="filter-btn" data-target="cs-mobile">Mobile</button>
+        <button class="filter-btn" data-target="cs-design">Design</button>
       </div>
 
-      <!-- 1. HERO / DESIGN -->
-      <div class="cs-row" id="cs-design" data-filter="design">
-        <span class="cs-tag">Design</span>
-        <h3 class="cs-title">Homepage &amp; First Impression</h3>
+      <!-- 1. LEAD CAPTURE / CONTACT FORM -->
+      <div class="cs-row" id="cs-leadcapture" data-filter="leadcapture">
+        <span class="cs-tag">Lead Capture</span>
+        <h3 class="cs-title">Turning Visitors Into Inquiries</h3>
         <div class="compare">
           <div class="panel before">
             <div class="panel-label">❌ Before</div>
-            <div class="panel-body" style="padding:0;">
-              <div class="browser-frame old">
-                <div class="browser-bar">
-                  <div class="browser-dots"><span></span><span></span><span></span></div>
-                  <div class="browser-url">northshorewellness.geocities.com/home</div>
-                </div>
-                <div class="browser-body plain">
-                  <div class="bad-home">
-                    <div class="logo">~ NoRtH sHoRe WeLLnEsS ~</div>
-                    <div class="fake-marquee">*** BEST PHYSICAL THERAPY IN TOWN!! WALK INS WELCOME!! ***</div>
-                    <h1>Welcome 2 Our Wellness And PT Center Official Homepage!!!</h1>
-                    <p>We do physical therapy, massage, chiropractic, dry needling, cupping, taping, nutrition, stretching, wellness coaching, personal training and so so much more for you!!</p>
-                    <p style="color:#cc0000;font-weight:bold;">PLEASE READ EVERYTHING BELOW. SITE UNDER CONSTRUCTION.</p>
-                    <div class="links">
-                      <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Services</a> |
-                      <a href="#">More</a> | <a href="#">Hours</a> | <a href="#">Contact</a>
-                    </div>
-                    <div class="hitcounter">Visitors: 000108</div>
-                  </div>
-                </div>
+            <div class="panel-body">
+              <div class="bad bad-contact">
+                <p>CONTACT:</p>
+                <p>Email: info@northshorewellness.com</p>
+                <p>Phone: 555-0142</p>
+                <p>(we try to check messages weekly)</p>
               </div>
             </div>
           </div>
           <div class="panel after">
             <div class="panel-label">✅ After</div>
-            <div class="panel-body" style="padding:0;">
-              <div class="browser-frame">
-                <div class="browser-bar">
-                  <div class="browser-dots"><span></span><span></span><span></span></div>
-                  <div class="browser-url">🔒 northshorewellnesspt.com</div>
+            <div class="panel-body">
+              <form class="good-form">
+                <h3>Send us a message</h3>
+                <div class="field">
+                  <label for="ns-name">Name</label>
+                  <input id="ns-name" type="text" placeholder="Jane Doe" />
                 </div>
-                <div class="browser-body">
-                  <div class="good-home">
-                    <div class="gh-brand">North Shore <span>Wellness &amp; PT</span></div>
-                    <h3>Feel Better. Move Better. Live Better.</h3>
-                    <p>Expert physical therapy and wellness care, built around your goals and your schedule.</p>
-                    <a class="mini-btn" href="#">Book a Free Consultation</a>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ns-email">Email</label>
+                    <input id="ns-email" type="email" placeholder="jane@email.com" />
+                  </div>
+                  <div class="field">
+                    <label for="ns-phone">Phone</label>
+                    <input id="ns-phone" type="tel" placeholder="(555) 123-4567" />
                   </div>
                 </div>
+                <div class="field">
+                  <label for="ns-service">What can we help with?</label>
+                  <select id="ns-service">
+                    <option>New client inquiry</option>
+                    <option>Question about services</option>
+                    <option>Booking / availability</option>
+                    <option>Something else</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="ns-msg">Message</label>
+                  <textarea id="ns-msg" placeholder="How can we help you?"></textarea>
+                </div>
+                <button class="form-btn" type="button">Send Message</button>
+                <p class="form-note">⚡ <strong>We respond within 1 hour</strong> during business hours.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+        <p class="cs-value"><strong>Every visitor who leaves without reaching out is a missed opportunity.</strong> A clear, simple inquiry form makes it effortless for people to contact you — so more visitors turn into real leads.</p>
+      </div>
+
+      <!-- 2. FAST RESPONSE / NOTIFICATIONS -->
+      <div class="cs-row" id="cs-response" data-filter="response">
+        <span class="cs-tag">Response</span>
+        <h3 class="cs-title">Responding Before the Lead Goes Cold</h3>
+        <div class="compare">
+          <div class="panel before">
+            <div class="panel-label">❌ Before</div>
+            <div class="panel-body">
+              <div class="bad bad-inbox">
+                <p>INBOX (last checked: sometime last week)</p>
+                <p>• Website form submission — 2 days ago (unread)</p>
+                <p>• "Hi, are you taking new clients?" — 3 days ago (unread)</p>
+                <p>• Voicemail — mailbox full</p>
+                <p>…nobody noticed these in time, and the leads moved on.</p>
+              </div>
+            </div>
+          </div>
+          <div class="panel after">
+            <div class="panel-label">✅ After</div>
+            <div class="panel-body">
+              <div class="notif-wrap">
+                <div class="notif-card">
+                  <div class="notif-icon">🔔</div>
+                  <div>
+                    <div class="notif-title">New inquiry received</div>
+                    <div class="notif-meta">Jane D. · via website form</div>
+                  </div>
+                  <div class="notif-time">just now</div>
+                </div>
+                <p class="notif-line">📲 Instantly sent to your phone, email &amp; team the moment it arrives.</p>
+                <a class="mini-btn" href="#">Reply Now</a>
               </div>
             </div>
           </div>
         </div>
-        <p class="cs-value"><strong>First impressions matter.</strong> A clean professional design builds trust instantly and keeps visitors on your page longer.</p>
+        <p class="cs-value"><strong>Speed matters.</strong> The faster a business responds to a new inquiry, the more likely that inquiry turns into a real conversation.</p>
       </div>
 
-      <!-- 2. TESTIMONIALS -->
-      <div class="cs-row" id="cs-testimonials" data-filter="testimonials">
-        <span class="cs-tag">Testimonials</span>
-        <h3 class="cs-title">Reviews &amp; Social Proof</h3>
+      <!-- 3. BOOKING / INQUIRY FLOW -->
+      <div class="cs-row" id="cs-booking" data-filter="booking">
+        <span class="cs-tag">Booking</span>
+        <h3 class="cs-title">Booking / Inquiry Flow</h3>
+        <div class="compare">
+          <div class="panel before">
+            <div class="panel-label">❌ Before</div>
+            <div class="panel-body">
+              <div class="bad bad-booking">
+                <p>TO BOOK:</p>
+                <p>Call to book during business hours, Monday to Friday 9am to 5pm.</p>
+                <p>(Phones are busy at lunch. Please try again later or leave a message.)</p>
+              </div>
+            </div>
+          </div>
+          <div class="panel after">
+            <div class="panel-label">✅ After</div>
+            <div class="panel-body">
+              <form class="good-form">
+                <h3>Request a time in seconds</h3>
+                <div class="field">
+                  <label for="ns-bservice">What are you looking for?</label>
+                  <select id="ns-bservice">
+                    <option>New client consultation</option>
+                    <option>Follow-up appointment</option>
+                    <option>General service inquiry</option>
+                    <option>Not sure yet — help me choose</option>
+                  </select>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ns-bdate">Pick a date</label>
+                    <input id="ns-bdate" type="date" />
+                  </div>
+                  <div class="field">
+                    <label for="ns-btime">Pick a time</label>
+                    <select id="ns-btime">
+                      <option>9:00 AM</option>
+                      <option>10:30 AM</option>
+                      <option>1:00 PM</option>
+                      <option>3:00 PM</option>
+                      <option>4:30 PM</option>
+                    </select>
+                  </div>
+                </div>
+                <button class="form-btn" type="button">Request This Time</button>
+                <p class="form-note">✅ Sends your request instantly — no phone tag required.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+        <p class="cs-value"><strong>Make the next step easy.</strong> A simple booking or inquiry flow removes friction and helps turn interest into a scheduled conversation.</p>
+      </div>
+
+      <!-- 4. TESTIMONIALS / TRUST -->
+      <div class="cs-row" id="cs-trust" data-filter="trust">
+        <span class="cs-tag">Trust</span>
+        <h3 class="cs-title">Testimonials / Trust</h3>
         <div class="compare">
           <div class="panel before">
             <div class="panel-label">❌ Before</div>
@@ -1007,124 +1138,13 @@
             </div>
           </div>
         </div>
-        <p class="cs-value"><strong>92% of consumers read reviews before booking.</strong> A clean testimonial gallery turns happy clients into your best marketing tool.</p>
+        <p class="cs-value"><strong>People check reviews before they reach out.</strong> A clean testimonial section reassures new visitors and makes them comfortable contacting you.</p>
       </div>
 
-      <!-- 3. CONTACT FORM -->
-      <div class="cs-row" id="cs-contact" data-filter="contact">
-        <span class="cs-tag">Contact Form</span>
-        <h3 class="cs-title">Getting In Touch</h3>
-        <div class="compare">
-          <div class="panel before">
-            <div class="panel-label">❌ Before</div>
-            <div class="panel-body">
-              <div class="bad bad-contact">
-                <p>CONTACT:</p>
-                <p>Email: info@northshorewellness.com</p>
-                <p>Phone: 555-0142</p>
-                <p>(we try to check messages weekly)</p>
-              </div>
-            </div>
-          </div>
-          <div class="panel after">
-            <div class="panel-label">✅ After</div>
-            <div class="panel-body">
-              <form class="good-form">
-                <h3>Send us a message</h3>
-                <div class="field">
-                  <label for="ns-name">Name</label>
-                  <input id="ns-name" type="text" placeholder="Jane Doe" />
-                </div>
-                <div class="field-row">
-                  <div class="field">
-                    <label for="ns-email">Email</label>
-                    <input id="ns-email" type="email" placeholder="jane@email.com" />
-                  </div>
-                  <div class="field">
-                    <label for="ns-phone">Phone</label>
-                    <input id="ns-phone" type="tel" placeholder="(555) 123-4567" />
-                  </div>
-                </div>
-                <div class="field">
-                  <label for="ns-service">Service</label>
-                  <select id="ns-service">
-                    <option>Physical Therapy</option>
-                    <option>Massage Therapy</option>
-                    <option>Chiropractic Care</option>
-                    <option>Wellness Coaching</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="ns-msg">Message</label>
-                  <textarea id="ns-msg" placeholder="How can we help you?"></textarea>
-                </div>
-                <button class="form-btn" type="button">Send Message</button>
-                <p class="form-note">⚡ <strong>We respond within 1 hour</strong> during business hours.</p>
-              </form>
-            </div>
-          </div>
-        </div>
-        <p class="cs-value"><strong>Every unanswered inquiry is lost revenue.</strong> An instant notification system means you never miss a lead again.</p>
-      </div>
-
-      <!-- 4. BOOKING -->
-      <div class="cs-row" id="cs-booking" data-filter="booking">
-        <span class="cs-tag">Booking</span>
-        <h3 class="cs-title">Scheduling An Appointment</h3>
-        <div class="compare">
-          <div class="panel before">
-            <div class="panel-label">❌ Before</div>
-            <div class="panel-body">
-              <div class="bad bad-booking">
-                <p>TO BOOK:</p>
-                <p>Call to book during business hours, Monday to Friday 9am to 5pm.</p>
-                <p>(Phones are busy at lunch. Please try again later or leave a message.)</p>
-              </div>
-            </div>
-          </div>
-          <div class="panel after">
-            <div class="panel-label">✅ After</div>
-            <div class="panel-body">
-              <form class="good-form">
-                <h3>Book online in seconds</h3>
-                <div class="field">
-                  <label for="ns-bservice">Select service</label>
-                  <select id="ns-bservice">
-                    <option>Physical Therapy — 60 min</option>
-                    <option>Massage Therapy — 60 min</option>
-                    <option>Chiropractic Adjustment — 30 min</option>
-                    <option>Free Consultation — 20 min</option>
-                  </select>
-                </div>
-                <div class="field-row">
-                  <div class="field">
-                    <label for="ns-bdate">Pick a date</label>
-                    <input id="ns-bdate" type="date" />
-                  </div>
-                  <div class="field">
-                    <label for="ns-btime">Pick a time</label>
-                    <select id="ns-btime">
-                      <option>9:00 AM</option>
-                      <option>10:30 AM</option>
-                      <option>1:00 PM</option>
-                      <option>3:00 PM</option>
-                      <option>4:30 PM</option>
-                    </select>
-                  </div>
-                </div>
-                <button class="form-btn" type="button">Book Now</button>
-                <p class="form-note">✅ Instant confirmation — no phone tag required.</p>
-              </form>
-            </div>
-          </div>
-        </div>
-        <p class="cs-value"><strong>Clients want to book on their schedule, not yours.</strong> Online booking removes friction and fills your calendar automatically.</p>
-      </div>
-
-      <!-- 5. MOBILE -->
+      <!-- 5. MOBILE DESIGN -->
       <div class="cs-row" id="cs-mobile" data-filter="mobile">
         <span class="cs-tag">Mobile</span>
-        <h3 class="cs-title">On A Phone</h3>
+        <h3 class="cs-title">Mobile Design</h3>
         <div class="compare">
           <div class="panel before">
             <div class="panel-label">❌ Before</div>
@@ -1163,7 +1183,60 @@
             </div>
           </div>
         </div>
-        <p class="cs-value"><strong>Over 60% of web traffic is mobile.</strong> If your site breaks on phone, you're losing more than half your potential clients.</p>
+        <p class="cs-value"><strong>Most visitors arrive on their phone.</strong> A mobile-friendly layout with large text and easy-to-tap buttons keeps them from leaving before they inquire.</p>
+      </div>
+
+      <!-- 6. WEBSITE DESIGN (supporting) -->
+      <div class="cs-row" id="cs-design" data-filter="design">
+        <span class="cs-tag">Design</span>
+        <h3 class="cs-title">Website Design</h3>
+        <div class="compare">
+          <div class="panel before">
+            <div class="panel-label">❌ Before</div>
+            <div class="panel-body" style="padding:0;">
+              <div class="browser-frame old">
+                <div class="browser-bar">
+                  <div class="browser-dots"><span></span><span></span><span></span></div>
+                  <div class="browser-url">northshorewellness.geocities.com/home</div>
+                </div>
+                <div class="browser-body plain">
+                  <div class="bad-home">
+                    <div class="logo">~ NoRtH sHoRe WeLLnEsS ~</div>
+                    <div class="fake-marquee">*** BEST PHYSICAL THERAPY IN TOWN!! WALK INS WELCOME!! ***</div>
+                    <h1>Welcome 2 Our Wellness And PT Center Official Homepage!!!</h1>
+                    <p>We do physical therapy, massage, chiropractic, dry needling, cupping, taping, nutrition, stretching, wellness coaching, personal training and so so much more for you!!</p>
+                    <p style="color:#cc0000;font-weight:bold;">PLEASE READ EVERYTHING BELOW. SITE UNDER CONSTRUCTION.</p>
+                    <div class="links">
+                      <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Services</a> |
+                      <a href="#">More</a> | <a href="#">Hours</a> | <a href="#">Contact</a>
+                    </div>
+                    <div class="hitcounter">Visitors: 000108</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel after">
+            <div class="panel-label">✅ After</div>
+            <div class="panel-body" style="padding:0;">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <div class="browser-dots"><span></span><span></span><span></span></div>
+                  <div class="browser-url">🔒 northshorewellnesspt.com</div>
+                </div>
+                <div class="browser-body">
+                  <div class="good-home">
+                    <div class="gh-brand">North Shore <span>Wellness &amp; PT</span></div>
+                    <h3>Feel Better. Move Better. Live Better.</h3>
+                    <p>Expert physical therapy and wellness care, built around your goals and your schedule.</p>
+                    <a class="mini-btn" href="#">Book a Free Consultation</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="cs-value"><strong>First impressions matter.</strong> A clean, professional design is the supporting layer that makes everything else — the form, the reviews, the booking — feel trustworthy enough to act on.</p>
       </div>
 
     </div>
@@ -1174,9 +1247,9 @@
     <div class="wrap">
       <h2>Ready to upgrade your website?</h2>
       <a class="btn" href="https://brickleyautomations.com">Contact Luke at Brickley Automations</a>
-      <p class="foot-note">Serving wellness businesses across North Reading, Reading, Andover, Burlington, and surrounding towns.</p>
+      <p class="foot-note">Serving local service businesses across North Reading, Reading, Andover, Burlington, and surrounding towns.</p>
       <div class="foot-brand">
-        <strong>Brickley Automations</strong> — Websites &amp; automation for local wellness businesses.
+        <strong>Brickley Automations</strong> — Helping local service businesses capture more leads, respond faster, and book more customers.
       </div>
     </div>
   </footer>
